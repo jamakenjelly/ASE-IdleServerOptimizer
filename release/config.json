@@ -1,0 +1,11 @@
+{
+    "IdleTickRate": 10.0,
+    "EmptyGracePeriodSeconds": 1800,
+    "Debug": false,
+    "SaveBeforeIdle": true,
+    "GarbageCollectBeforeIdle": true,
+    "WakeOnConnectSeconds": 120,
+    "WakeOnRconSeconds": 30,
+    "FreezeWildDinosWhenIdle": true,
+    "FreezeTimeDilation": 0.01
+}

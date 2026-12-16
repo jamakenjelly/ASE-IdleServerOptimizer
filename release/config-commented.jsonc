@@ -1,0 +1,24 @@
+// IdleServerOptimizer - the config explained. Documentation only; the plugin reads config.json.
+{
+    // Tick rate while the server is empty. The server's own rate is the ceiling.
+    "IdleTickRate": 10.0,
+
+    // How long the server must be continuously empty before idling starts (1800 = 30 minutes).
+    "EmptyGracePeriodSeconds": 1800,
+
+    "Debug": false,
+
+    // Once, just before idling starts: save the world, then run one garbage collection.
+    "SaveBeforeIdle": true,
+    "GarbageCollectBeforeIdle": true,
+
+    // Full speed for this long after a first connection attempt / any RCON command
+    // (the server manager's save, status ...). 0 = off.
+    "WakeOnConnectSeconds": 120,
+    "WakeOnRconSeconds": 30,
+
+    // While idle, wild creatures are slowed to a near standstill (their own time speed).
+    // Tames and corpses are left alone. Restored on any wake.
+    "FreezeWildDinosWhenIdle": true,
+    "FreezeTimeDilation": 0.01
+}
